@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>toonix</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">toonix<span>.ui</span></div>
+  <nav id="shows" class="chips"></nav>
+  <input id="q" class="search" type="search" placeholder="filter episodes" autocomplete="off" spellcheck="false">
+</header>
+
+<main>
+  <section id="player-wrap" class="player-wrap">
+    <div class="player">
+      <video id="video" playsinline controls preload="metadata"></video>
+      <div id="overlay" class="overlay">pick an episode</div>
+    </div>
+    <div class="meta">
+      <div class="meta-left">
+        <h1 id="ep-title">—</h1>
+        <p id="ep-sub" class="sub">—</p>
+      </div>
+      <div class="meta-right">
+        <div id="sources" class="sources"></div>
+        <div class="nav">
+          <button id="prev" title="previous (p)">‹</button>
+          <button id="next" title="next (n)">›</button>
+        </div>
+      </div>
+    </div>
+    <div id="srcinfo" class="srcinfo"></div>
+  </section>
+
+  <section class="browser">
+    <div class="row">
+      <div id="seasons" class="chips seasons"></div>
+    </div>
+    <div id="eps" class="eps"></div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
